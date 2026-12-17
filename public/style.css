@@ -1,0 +1,44 @@
+:root{--bg:#f2f2f7;--card:#fff;--ink:#111;--mut:#8e8e93;--line:#e5e5ea;--yel:#ffee8c;--ok:#16883f;--ko:#d92d20;--sel:#111;--selt:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--mut:#98989d;--line:#2c2c2e;--yel:#5c4c00;--ok:#32d26b;--ko:#ff6b5e;--sel:#f5f5f7;--selt:#111;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--mut:#98989d;--line:#2c2c2e;--yel:#5c4c00;--ok:#32d26b;--ko:#ff6b5e;--sel:#f5f5f7;--selt:#111;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0 auto;max-width:560px;background:var(--bg);color:var(--ink);font:15px/1.35 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;padding:12px 10px 28px}
+body.so{padding-bottom:520px}
+header .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+h1{font-size:34px;margin:0;letter-spacing:-.5px}
+#yr{font-size:20px;color:var(--mut)}
+.pill{font-size:13px;font-weight:600;background:var(--card);border-radius:999px;padding:4px 11px}
+.nav{display:flex;gap:8px;margin:10px 0 6px}
+button{font:inherit;color:var(--ink);background:var(--card);border:0;border-radius:12px;padding:8px 16px;cursor:pointer}
+.nav button{font-size:18px;line-height:1}.nav #td{font-size:14px;font-weight:600}
+#rip{margin:4px 2px 10px;font-size:13px;color:var(--mut)}
+.cal{background:var(--card);border-radius:20px;padding:4px 2px 6px;display:block}
+.hd,.w{display:grid;grid-template-columns:repeat(7,1fr)}
+.hd span{text-align:center;color:var(--mut);font-size:13px;padding:8px 0 4px}
+.d{min-height:80px;border-top:1px solid var(--line);padding:3px 1px;position:relative;cursor:pointer;overflow:hidden}
+.d .n{display:block;width:26px;height:24px;line-height:24px;margin:0 auto 3px;text-align:center;border-radius:8px;font-size:15px}
+.d.out{opacity:.4}.d.off{background:var(--yel)}
+.d.today .n{box-shadow:inset 0 0 0 2px #0a84ff}
+.d.gj .n{color:var(--ko);font-weight:700}
+.d.sel .n{background:var(--sel);color:var(--selt);font-weight:700}
+.wk{position:absolute;left:3px;top:4px;font-size:9px;color:var(--mut);font-weight:400}
+.ch i{display:block;font-style:normal;font-size:9.5px;font-weight:600;border-radius:4px;padding:1px 0;margin:0 1px 2px;text-align:center;white-space:nowrap;overflow:hidden}
+.ch{text-align:center}.bl{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:9.5px;font-weight:700;margin:1px}.bl.z{opacity:.4}
+#sum{background:var(--card);border-radius:20px;padding:6px 16px 14px;margin-top:12px}
+.r{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+.big{margin-top:12px;font-size:22px;font-weight:700}
+.big small{display:block;font-size:13px;font-weight:400;color:var(--mut)}
+.ok{color:var(--ok)}.ko{color:var(--ko)}
+details{margin-top:12px;background:var(--card);border-radius:16px;padding:12px 16px;font-size:14px}
+summary{color:var(--mut);cursor:pointer}
+details label{display:block;margin-top:10px}
+details input[type=text],textarea{width:100%;box-sizing:border-box;margin-top:4px;padding:8px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px}
+#sh{max-height:82vh;overflow:auto;position:fixed;left:0;right:0;bottom:0;max-width:560px;margin:0 auto;background:var(--card);border-radius:20px 20px 0 0;box-shadow:0 -6px 24px #0003;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));display:none;z-index:5}
+#sh.on{display:block}
+.sh1{display:flex;justify-content:space-between;align-items:center;font-size:17px}
+.mut{color:var(--mut);font-size:13px;margin-top:2px}
+.ad{display:flex;align-items:center;gap:5px;margin:6px 0;font-size:13px}.ad span{flex:1;min-width:64px}.ad button{padding:6px 7px;border-radius:9px;font-size:13px;background:var(--bg)}.ad input{width:58px;text-align:center;padding:6px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:9px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 10px}
+.g button{background:var(--bg);text-align:left;padding:10px 12px;font-weight:600;font-size:14px;border-radius:12px}
+.g small{display:block;font-weight:400;font-size:12px;opacity:.75}
+#sd{align-self:center;font-size:13px;color:var(--mut);margin-left:4px}

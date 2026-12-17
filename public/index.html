@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turni Gualco</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Turni">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f2f2f7">
+<meta name="claude:search" content="Calendario mensile personale per segnare i turni di un medico: mattino, pomeriggio, giorno e notte, più ferie, recupero ore, riposo compensativo, formazione, visita medica e malattia. Calcola il monte ore del mese su 38 ore settimanali, evidenzia domeniche e festivi in giallo e riporta credito o debito orario al mese successivo. Aspetto simile a un’app di turni con etichette colorate.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<div class="t"><h1 id="mt"></h1><span id="yr"></span><span class="pill" id="pill"></span></div>
+<div class="nav"><button id="pv" aria-label="Mese precedente">‹</button><button id="td">Oggi</button><button id="nx" aria-label="Mese successivo">›</button><span id="sd"></span></div>
+<p id="rip"></p>
+</header>
+<main class="cal"><div class="hd"><span>L</span><span>M</span><span>M</span><span>G</span><span>V</span><span>S</span><span>D</span></div><div id="g"></div></main>
+<section id="sum"></section>
+<details><summary>Impostazioni e backup</summary>
+<label>Saldo iniziale (credito + o debito −), per esempio +3:20 oppure −5:00<input type="text" id="o" inputmode="text"></label>
+
+<p><button id="ex">Esporta dati (file .json)</button> <button id="im">Importa dati da file</button><input type="file" id="fi" accept=".json,application/json" hidden></p>
+<p class="mut" id="ms">Con la sincronizzazione attiva, l’importazione si unisce ai dati già presenti.</p>
+<p><b>Sincronizzazione tra dispositivi</b> <button id="sy">Sincronizza ora</button></p>
+<p class="mut" id="ss"></p>
+<label>Se il download non funziona sul tuo dispositivo: copia questo testo; per ripristinare incollalo qui e tocca il pulsante<textarea id="bk" rows="4"></textarea></label>
+<p><button id="rs">Ripristina da testo</button></p>
+<p class="mut">I dati restano salvati su questo dispositivo, nel browser che stai usando.</p>
+</details>
+<div id="sh"></div>
+<script src="app.js"></script></body></html>
